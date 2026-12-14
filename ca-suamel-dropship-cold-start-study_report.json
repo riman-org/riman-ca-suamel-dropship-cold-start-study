@@ -861,5 +861,9 @@
       ],
       "conclusion": "L'évaluation empirique de Suamel™ dans le cadre du dropshipping sans stock au Canada démontre une adéquation produit-marché robuste concernant la performance fonctionnelle, mais des défis significatifs dans l'acquisition de confiance. Avec un taux de satisfaction Top-2-Box de 76,6 %, la formulation répond efficacement aux besoins d'hydratation et de beauté propre. Cependant, le NPS négatif (-22) souligne la fragilité de la phase de démarrage à froid pour les planificateurs indépendants ne disposant pas de stock physique. Le succès stratégique dépend du démantèlement des barrières de confiance par une transparence radicale — spécifiquement via des rapports d'ingrédients accessibles et des données cliniques vérifiées — et de l'alignement de la logistique avec les attentes des consommateurs pour une livraison rapide et fiable. Les itérations futures doivent se concentrer sur la conversion du sentiment passif en plaidoyer en exploitant la crédibilité B2B et le contenu éducatif autour de la santé du microbiome."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
